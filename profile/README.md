@@ -37,12 +37,11 @@ FireflyDevs 不限制开发方向和项目类型，但**所有项目必须与流
 
 ## 组织项目链接
 
-| 项目 | 地址 |
+| 项目 | 简介 |
 | --- | --- |
-| FireflyLoveSite | https://github.com/FireflyDevs/FireflyLoveSite |
-| 简介 | 一个尚在筹备中的非官方《崩坏：星穹铁道》流萤主题同好网站。 |
-| 正式站点 | https://流萤.love |
-| 开发预览 | https://dev.流萤.love |
+| [FireflyLoveSite](https://github.com/FireflyDevs/FireflyLoveSite) | 一个尚在筹备中的非官方《崩坏：星穹铁道》流萤主题同好网站。<br>正式站点 [https://流萤.love](https://流萤.love) |
+| [FireflyAfterFlare](https://github.com/FireflyDevs/FireflyAfterFlare) | 流萤·末光 动态立绘 <br>在线观看 [https://likefirefly.com/FireflyAfterFlare/](https://likefirefly.com/FireflyAfterFlare/) |
+
 
 ### 提交建议
 
